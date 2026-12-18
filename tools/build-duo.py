@@ -149,6 +149,7 @@ def page(shots, names):
     <span>© 2026 Lukas Kaibel</span>
     <nav aria-label="Contact and legal">
       <a href="../contact/">Contact</a>
+      <a href="../press/">Press</a>
       <a href="../privacy/">Privacy</a>
       <a href="../terms/">Terms</a>
       <a href="../impressum/">Impressum</a>

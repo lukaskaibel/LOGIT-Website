@@ -109,7 +109,8 @@ def markdown(source):
 # --- The page around it. -------------------------------------------------------------------------------------------
 
 def page(slug, title, description, body):
-    links = [("contact", "Contact"), ("privacy", "Privacy"), ("terms", "Terms"), ("impressum", "Impressum")]
+    links = [("contact", "Contact"), ("press", "Press"), ("privacy", "Privacy"), ("terms", "Terms"),
+             ("impressum", "Impressum")]
     nav = "\n".join(
         f'      <a href="../{s}/"{" aria-current=\"page\"" if s == slug else ""}>{label}</a>' for s, label in links)
     return f"""<!doctype html>
