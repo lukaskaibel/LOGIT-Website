@@ -11,6 +11,7 @@ law ask for:
 | --- | --- | --- |
 | Home | `/` | Marketing URL in App Store Connect |
 | Contact & Support | `/contact/` | Support URL |
+| Press | `/press/` | Articles that feature LOGIT |
 | Privacy Policy | `/privacy/` | Privacy Policy URL |
 | Terms of Use | `/terms/` | |
 | Impressum | `/impressum/` | |
@@ -46,5 +47,7 @@ Python 3, and `extract-phones.py` needs Pillow and NumPy.
 - **iPhone Duo screenshots:** `python3 tools/build-duo.py <folder>` turns a folder of Duo screenshots
   (`open-sideways/`, `open-upright/`, `closed/` and an `INDEX.md` naming each screen) into `site/iphone-duo/` and
   `site/images/duo/`. It needs `cwebp`. The four screens at the top of the page and their lines are in the script.
+- **Press:** an article that features LOGIT gets a `card` at the top of the list in `site/press/index.html`:
+  its title, the publication, the month and, if it isn't in English, its language (with `hreflang` on the link).
 - **Contact address:** `logit.app@icloud.com`, the address the app's Support button writes to. It appears in
   `site/contact/`, `site/impressum/` and `tools/build-legal.py`.
